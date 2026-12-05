@@ -400,11 +400,6 @@ export default function Login() {
           </button>
         </div>
 
-        <p className="mt-6 text-center text-xs text-gray-500">
-          Default admin: <span className="font-mono">admin@sagip.ph / pawhome2026</span>
-          <br />
-          or create your own via <span className="font-semibold text-brand-600">Admin login → Create admin account</span>
-        </p>
       </div>
     </section>
   )
