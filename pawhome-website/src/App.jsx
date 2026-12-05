@@ -53,7 +53,7 @@ function Shell() {
 export default function App() {
   return (
     <AuthProvider>
-      <BrowserRouter basename="/SAGIP/">
+      <BrowserRouter>
         <Shell />
       </BrowserRouter>
     </AuthProvider>
